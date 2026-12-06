@@ -14,7 +14,7 @@ from PIL import Image, UnidentifiedImageError
 
 MODELS_DIR = os.environ.get("MODELS_DIR", os.path.join(os.path.dirname(__file__), "..", "..", "models"))
 IMG_SIZE = (224, 224)
-FORMATOS_PERMITIDOS = {"JPEG", "PNG", "WEBP", "BMP"}
+FORMATOS_PERMITIDOS = {"JPEG", "PNG", "WEBP", "BMP", "AVIF", "MPO"}
 MAX_BYTES = 5 * 1024 * 1024  # 5 MB
 
 
