@@ -1,0 +1,98 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 640" font-family="Segoe UI, Arial, sans-serif">
+  <defs>
+    <marker id="f" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#4B5563"/></marker>
+  </defs>
+  <rect width="1100" height="640" fill="#FFFFFF"/>
+  <text x="550" y="38" text-anchor="middle" font-size="22" font-weight="700" fill="#111827">Arquitectura final – Asistente Corporativo Inteligente</text>
+
+  <!-- zonas -->
+  <rect x="20" y="70" width="230" height="540" rx="12" fill="#F3F4F6" stroke="#D1D5DB"/>
+  <text x="135" y="95" text-anchor="middle" font-size="14" font-weight="700" fill="#374151">Usuario</text>
+  <rect x="270" y="70" width="240" height="540" rx="12" fill="#EFF6FF" stroke="#BFDBFE"/>
+  <text x="390" y="95" text-anchor="middle" font-size="14" font-weight="700" fill="#1D4ED8">Streamlit Community Cloud</text>
+  <rect x="530" y="70" width="90" height="540" rx="12" fill="#FFF7ED" stroke="#FED7AA"/>
+  <text x="575" y="95" text-anchor="middle" font-size="13" font-weight="700" fill="#C2410C">Cloudflare</text>
+  <rect x="640" y="70" width="440" height="540" rx="12" fill="#ECFDF5" stroke="#A7F3D0"/>
+  <text x="860" y="95" text-anchor="middle" font-size="14" font-weight="700" fill="#047857">Google Colab – API REST Flask</text>
+
+  <!-- usuario -->
+  <rect x="45" y="260" width="180" height="90" rx="10" fill="#FFFFFF" stroke="#6B7280"/>
+  <text x="135" y="295" text-anchor="middle" font-size="15" font-weight="600">👤 Empleado</text>
+  <text x="135" y="318" text-anchor="middle" font-size="12" fill="#4B5563">texto + captura</text>
+  <text x="135" y="336" text-anchor="middle" font-size="12" fill="#4B5563">desde el navegador</text>
+
+  <!-- streamlit -->
+  <rect x="290" y="130" width="200" height="440" rx="10" fill="#FFFFFF" stroke="#3B82F6"/>
+  <text x="390" y="160" text-anchor="middle" font-size="15" font-weight="700">streamlit_app.py</text>
+  <g font-size="12.5" fill="#1F2937">
+    <rect x="305" y="180" width="170" height="44" rx="6" fill="#DBEAFE"/><text x="390" y="207" text-anchor="middle">💬 Chat con el agente</text>
+    <rect x="305" y="234" width="170" height="44" rx="6" fill="#DBEAFE"/><text x="390" y="261" text-anchor="middle">🖼️ Clasificador visual</text>
+    <rect x="305" y="288" width="170" height="44" rx="6" fill="#DBEAFE"/><text x="390" y="315" text-anchor="middle">📊 Monitoreo</text>
+    <rect x="305" y="342" width="170" height="44" rx="6" fill="#DBEAFE"/><text x="390" y="369" text-anchor="middle">🔍 Traza / transparencia</text>
+    <rect x="305" y="396" width="170" height="60" rx="6" fill="#F9FAFB" stroke="#E5E7EB"/>
+    <text x="390" y="420" text-anchor="middle">Cliente HTTP</text><text x="390" y="440" text-anchor="middle" font-size="11" fill="#6B7280">timeout · reintento · errores</text>
+    <text x="390" y="500" text-anchor="middle" font-size="11" fill="#6B7280">Secrets: API_URL, API_KEY</text>
+    <text x="390" y="520" text-anchor="middle" font-size="11" fill="#6B7280">Código desde GitHub</text>
+  </g>
+
+  <!-- tunnel -->
+  <rect x="540" y="270" width="70" height="70" rx="10" fill="#FFFFFF" stroke="#F97316"/>
+  <text x="575" y="300" text-anchor="middle" font-size="12" font-weight="600">Tunnel</text>
+  <text x="575" y="318" text-anchor="middle" font-size="10" fill="#6B7280">HTTPS</text>
+
+  <!-- api -->
+  <rect x="660" y="120" width="400" height="74" rx="10" fill="#FFFFFF" stroke="#10B981"/>
+  <text x="860" y="146" text-anchor="middle" font-size="14" font-weight="700">api/app.py – Endpoints</text>
+  <text x="860" y="168" text-anchor="middle" font-size="11.5" fill="#374151">/health · /api/v1/intent · /api/v1/image · /api/v1/agent · /api/v1/metrics</text>
+  <text x="860" y="185" text-anchor="middle" font-size="11" fill="#6B7280">validación · manejo de errores JSON · API key opcional</text>
+
+  <rect x="660" y="214" width="400" height="150" rx="10" fill="#FFFFFF" stroke="#7C3AED" stroke-width="2"/>
+  <text x="860" y="238" text-anchor="middle" font-size="14" font-weight="700" fill="#5B21B6">Agente híbrido (agent.py)</text>
+  <rect x="675" y="250" width="180" height="100" rx="8" fill="#F5F3FF"/>
+  <text x="765" y="270" text-anchor="middle" font-size="12.5" font-weight="700">Capa reactiva</text>
+  <text x="765" y="290" text-anchor="middle" font-size="11">urgencias → escalar</text>
+  <text x="765" y="307" text-anchor="middle" font-size="11">saludo / despedida</text>
+  <text x="765" y="324" text-anchor="middle" font-size="11">baja confianza → aclarar</text>
+  <rect x="865" y="250" width="180" height="100" rx="8" fill="#EDE9FE"/>
+  <text x="955" y="270" text-anchor="middle" font-size="12.5" font-weight="700">Capa deliberativa</text>
+  <text x="955" y="290" text-anchor="middle" font-size="11">meta = texto + imagen + memoria</text>
+  <text x="955" y="307" text-anchor="middle" font-size="11">coherencia · datos faltantes</text>
+  <text x="955" y="324" text-anchor="middle" font-size="11">plan → acciones → folio</text>
+
+  <rect x="660" y="386" width="125" height="96" rx="10" fill="#FFFFFF" stroke="#10B981"/>
+  <text x="722" y="410" text-anchor="middle" font-size="13" font-weight="700">NLP</text>
+  <text x="722" y="430" text-anchor="middle" font-size="11">limpieza + stemming</text>
+  <text x="722" y="447" text-anchor="middle" font-size="11">TF-IDF</text>
+  <text x="722" y="464" text-anchor="middle" font-size="11">Naive Bayes</text>
+  <rect x="797" y="386" width="125" height="96" rx="10" fill="#FFFFFF" stroke="#10B981"/>
+  <text x="860" y="410" text-anchor="middle" font-size="13" font-weight="700">Visión</text>
+  <text x="860" y="430" text-anchor="middle" font-size="11">ResNet50</text>
+  <text x="860" y="447" text-anchor="middle" font-size="11">transfer learning</text>
+  <text x="860" y="464" text-anchor="middle" font-size="11">Apps / Vehiculos</text>
+  <rect x="934" y="386" width="126" height="96" rx="10" fill="#FFFFFF" stroke="#10B981"/>
+  <text x="997" y="410" text-anchor="middle" font-size="13" font-weight="700">Memoria</text>
+  <text x="997" y="430" text-anchor="middle" font-size="11">por sesión</text>
+  <text x="997" y="447" text-anchor="middle" font-size="11">trámite pendiente</text>
+  <text x="997" y="464" text-anchor="middle" font-size="11">historial</text>
+
+  <rect x="660" y="500" width="400" height="90" rx="10" fill="#FFFFFF" stroke="#9CA3AF" stroke-dasharray="5 4"/>
+  <text x="860" y="524" text-anchor="middle" font-size="13" font-weight="700">Monitoreo y entrenamiento</text>
+  <text x="860" y="545" text-anchor="middle" font-size="11">logs/api.log · latencia · tasa de error · fallback · intenciones</text>
+  <text x="860" y="563" text-anchor="middle" font-size="11">training/*.py → models/ + reports/metricas_*.json</text>
+  <text x="860" y="580" text-anchor="middle" font-size="11">Datos desde Google Drive</text>
+
+  <!-- flechas -->
+  <g stroke="#4B5563" stroke-width="2" fill="none" marker-end="url(#f)">
+    <path d="M225 295 L288 295"/>
+    <path d="M288 320 L227 320"/>
+    <path d="M490 295 L538 295"/>
+    <path d="M538 320 L492 320"/>
+    <path d="M610 300 L658 160"/>
+    <path d="M860 194 L860 212"/>
+    <path d="M722 364 L722 384"/>
+    <path d="M860 364 L860 384"/>
+    <path d="M997 364 L997 384"/>
+  </g>
+  <text x="256" y="285" text-anchor="middle" font-size="10" fill="#6B7280">HTTPS</text>
+  <text x="514" y="285" text-anchor="middle" font-size="10" fill="#6B7280">JSON</text>
+</svg>
