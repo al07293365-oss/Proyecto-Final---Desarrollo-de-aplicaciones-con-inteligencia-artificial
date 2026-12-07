@@ -75,7 +75,7 @@ def estado_api():
 
 # --------------------------------------------------------------- sidebar
 with st.sidebar:
-    st.title("🤖 Asistente IA")
+    st.title("Asistente IA")
     st.caption("Asistente corporativo para empleados")
 
     salud, err = estado_api()
@@ -95,13 +95,13 @@ with st.sidebar:
     st.divider()
     st.markdown("**Puedo ayudarte con:**\n- 🏖️ Vacaciones\n- 💻 Soporte de TI\n- 🚗 Vehículos\n- ⚠️ Incidentes\n- 📋 Auditorías\n- ❓ Consultas generales")
     st.divider()
-    if st.button("🗑️ Nueva conversación", use_container_width=True):
+    if st.button("Nueva conversación", use_container_width=True):
         llamar_api("POST", "/api/v1/agent/reset", json={"session_id": st.session_state.session_id})
         st.session_state.session_id = uuid.uuid4().hex[:12]
         st.session_state.mensajes = []
         st.rerun()
     st.caption(f"Sesión: `{st.session_state.session_id}`")
-    st.caption("🔒 No compartas contraseñas ni datos personales sensibles. Las respuestas son generadas por IA y "
+    st.caption("No compartas contraseñas ni datos personales sensibles. Las respuestas son generadas por IA y "
                "no sustituyen la revisión de RH, TI o Seguridad.")
 
 tab_chat, tab_vision, tab_monitor, tab_info = st.tabs(["💬 Asistente", "🖼️ Clasificador visual", "📊 Monitoreo", "ℹ️ Acerca de"])
@@ -110,7 +110,7 @@ tab_chat, tab_vision, tab_monitor, tab_info = st.tabs(["💬 Asistente", "🖼�
 # ------------------------------------------------------------ tab: chat
 def mostrar_detalle(res):
     """Panel de transparencia: qué entendió el sistema y por qué decidió eso."""
-    with st.expander("🔍 ¿Cómo lo decidió el agente?"):
+    with st.expander("¿Cómo lo decidió el agente?"):
         c1, c2, c3 = st.columns(3)
         c1.metric("Intención", NOMBRES.get(res.get("intencion"), res.get("intencion")))
         if res.get("nlp"):
@@ -160,7 +160,7 @@ with tab_chat:
 
 # ---------------------------------------------------------- tab: visión
 with tab_vision:
-    st.subheader("🖼️ Clasificador visual (ResNet50)")
+    st.subheader("Clasificador visual")
     st.write("Sube una captura y el modelo indicará si corresponde a una **aplicación corporativa** o al **sistema de gestión vehicular**.")
     archivo = st.file_uploader("Imagen", type=["png", "jpg", "jpeg", "webp"], key="vision_up")
     if archivo:
@@ -177,7 +177,7 @@ with tab_vision:
                     st.warning("Confianza baja: el resultado podría no ser correcto.")
 
     st.divider()
-    st.subheader("🧪 Probar el clasificador de intenciones")
+    st.subheader("Probar el clasificador de intenciones")
     frase = st.text_input("Escribe una frase", placeholder="Necesito reportar un accidente")
     if frase:
         res, err = llamar_api("POST", "/api/v1/intent", json={"texto": frase})
@@ -190,7 +190,7 @@ with tab_vision:
 
 # -------------------------------------------------------- tab: monitoreo
 with tab_monitor:
-    st.subheader("📊 Monitoreo del sistema")
+    st.subheader("Monitoreo del sistema")
     if st.button("Actualizar métricas"):
         st.rerun()
     datos, err = llamar_api("GET", "/api/v1/metrics")
@@ -232,7 +232,7 @@ with tab_monitor:
 
 # ------------------------------------------------------------ tab: info
 with tab_info:
-    st.subheader("ℹ️ Acerca del sistema")
+    st.subheader("Acerca del sistema")
     st.markdown("""
 **Problema:** los empleados pierden tiempo buscando a qué área dirigir sus solicitudes (vacaciones, soporte de TI,
 vehículos, incidentes, auditorías) y las urgencias pueden atenderse tarde.
