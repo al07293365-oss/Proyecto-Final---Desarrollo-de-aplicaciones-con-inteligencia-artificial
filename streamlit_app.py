@@ -247,5 +247,6 @@ vehículos, incidentes, auditorías) y las urgencias pueden atenderse tarde.
 
 **Uso responsable:** el sistema puede equivocarse. Las decisiones importantes (aprobar vacaciones, atender un
 incidente) siempre las revisa una persona. No ingreses contraseñas ni datos personales sensibles.
+
+Creado por Jose Manuel Leal Chapa:)
 """)
-    st.caption(f"API: {API_URL}")
