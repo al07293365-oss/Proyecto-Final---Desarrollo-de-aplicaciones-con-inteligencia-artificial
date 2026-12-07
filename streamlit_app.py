@@ -88,22 +88,6 @@ tab_chat, tab_vision, tab_info = st.tabs(["Asistente", "Clasificador visual", "A
 
 
 # ------------------------------------------------------------ tab: chat
-def mostrar_detalle(res):
-    """Panel de transparencia: qué entendió el sistema y por qué decidió eso."""
-    with st.expander("¿Cómo lo decidió el agente?"):
-        c1, c2, c3 = st.columns(3)
-        c1.metric("Intención", NOMBRES.get(res.get("intencion"), res.get("intencion")))
-        if res.get("nlp"):
-            c2.metric("Confianza NLP", f"{res['nlp']['confianza']:.0%}")
-        if res.get("vision"):
-            c3.metric("Imagen", res["vision"]["categoria"], f"{res['vision']['confianza']:.0%}")
-        st.write(f"**Capa del agente:** {res.get('capa')} · **Prioridad:** {res.get('prioridad')} · **Estado:** {res.get('estado')}")
-        if res.get("plan"):
-            st.write("**Plan:** " + " → ".join(("✅ " if p["estado"] == "completado" else "⏳ ") + p["paso"] for p in res["plan"]))
-        st.write("**Traza de razonamiento:**")
-        for paso in res.get("traza", []):
-            st.write(f"- {paso}")
-
 
 with tab_chat:
     st.subheader("¿En qué te puedo ayudar hoy?")
@@ -116,8 +100,6 @@ with tab_chat:
             if msg.get("imagen"):
                 st.image(msg["imagen"], width=220)
             st.write(msg["texto"])
-            if msg.get("detalle"):
-                mostrar_detalle(msg["detalle"])
 
     imagen = st.file_uploader("Adjuntar captura (opcional)", type=["png", "jpg", "jpeg", "webp"],
                               key=f"up_{st.session_state.uploader_key}")
