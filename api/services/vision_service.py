@@ -1,10 +1,3 @@
-"""
-Servicio de visión por computadora: clasificador ResNet50 (Apps vs Vehiculos).
-
-Carga el modelo entrenado por training/train_vision.py. TensorFlow se importa
-solo cuando se carga el modelo, así la API puede arrancar (y responder /health)
-aunque TensorFlow tarde o falle.
-"""
 import io
 import json
 import os
