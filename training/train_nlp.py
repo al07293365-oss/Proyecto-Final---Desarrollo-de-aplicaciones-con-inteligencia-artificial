@@ -1,12 +1,3 @@
-"""
-Entrenamiento del clasificador de intenciones (TF-IDF + Naive Bayes).
-
-Uso:   python training/train_nlp.py --data data/Datasheet.csv
-Salida:
-  models/modelo_nlp.pkl, models/vectorizer.pkl
-  reports/metricas_nlp.json            (accuracy, precision, recall, F1, validación cruzada)
-  reports/matriz_confusion_nlp.png
-"""
 import argparse
 import json
 import os
