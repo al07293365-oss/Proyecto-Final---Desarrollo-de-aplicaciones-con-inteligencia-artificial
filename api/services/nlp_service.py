@@ -1,9 +1,3 @@
-"""
-Servicio de NLP: clasificador de intenciones (TF-IDF + Naive Bayes).
-
-Carga el modelo y el vectorizador entrenados por training/train_nlp.py
-y expone una sola función: predecir(texto) -> intención + confianza.
-"""
 import os
 
 import joblib
