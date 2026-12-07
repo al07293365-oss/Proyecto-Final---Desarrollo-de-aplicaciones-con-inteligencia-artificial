@@ -88,7 +88,7 @@ with st.sidebar:
     if salud:
         m = salud.get("modelos", {})
         st.write(f"NLP: {'🟢' if m.get('nlp', {}).get('cargado') else '🔴'} · Visión: {'🟢' if m.get('vision', {}).get('cargado') else '🔴'}")
-    if st.button("🔄 Revisar conexión", use_container_width=True):
+    if st.button("Revisar conexión", use_container_width=True):
         estado_api.clear()
         st.rerun()
 
@@ -139,7 +139,7 @@ with tab_chat:
             if msg.get("detalle"):
                 mostrar_detalle(msg["detalle"])
 
-    imagen = st.file_uploader("📎 Adjuntar captura (opcional)", type=["png", "jpg", "jpeg", "webp"],
+    imagen = st.file_uploader("Adjuntar captura (opcional)", type=["png", "jpg", "jpeg", "webp"],
                               key=f"up_{st.session_state.uploader_key}")
     texto = st.chat_input("Escribe tu mensaje…")
     enviar_solo_imagen = imagen is not None and st.button("Enviar solo la imagen")
