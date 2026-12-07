@@ -18,7 +18,7 @@ import pandas as pd
 import requests
 import streamlit as st
 
-st.set_page_config(page_title="Asistente Corporativo IA", page_icon="🤖", layout="wide")
+st.set_page_config(page_title="Asistente Corporativo IA", page_icon="", layout="wide")
 
 
 def config(nombre, defecto=""):
