@@ -1,22 +1,3 @@
-"""
-Agente inteligente HÍBRIDO (reactivo + deliberativo).
-
-Ciclo del agente:  PERCIBIR  ->  CAPA REACTIVA  ->  CAPA DELIBERATIVA  ->  ACTUAR
-
-1. Percepción: usa el clasificador de intenciones (texto) y el clasificador
-   visual (imagen) como sus "sensores".
-2. Capa reactiva (reglas condición -> acción, respuesta inmediata):
-   - saludo / despedida
-   - URGENCIA (accidente, incendio, herido...) -> escala el incidente sin deliberar
-   - baja confianza del modelo -> pide aclaración (fallback)
-3. Capa deliberativa (razona con su estado/memoria y arma un plan):
-   - decide la meta (intención) combinando texto, imagen y memoria de la sesión
-   - revisa si texto e imagen son coherentes
-   - revisa si le falta algún dato obligatorio (slot) y lo pide
-   - ejecuta el plan de la intención y genera un folio
-4. Acción: devuelve la respuesta, el plan, las acciones y una TRAZA que
-   explica cada decisión (transparencia, consideración ética).
-"""
 import itertools
 import os
 import threading
