@@ -1,11 +1,3 @@
-"""
-Interfaz web (Streamlit) del Asistente Corporativo Inteligente.
-
-Configura la URL de la API en .streamlit/secrets.toml (o en los Secrets de
-Streamlit Cloud):
-    API_URL = "https://xxxx.trycloudflare.com"
-    API_KEY = ""   # opcional
-"""
 import os
 import time
 import uuid
