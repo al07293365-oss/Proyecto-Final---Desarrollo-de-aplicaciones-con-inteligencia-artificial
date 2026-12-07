@@ -1,23 +1,3 @@
-"""
-Entrenamiento del clasificador visual (ResNet50 + transfer learning).
-
-Estructura esperada del dataset:
-    dataset/
-      train/       Apps/  Vehiculos/
-      validation/  Apps/  Vehiculos/
-      test/        Apps/  Vehiculos/
-
-Uso:   python training/train_vision.py --data dataset --epochs 10
-Salida:
-  models/vision_model.keras, models/vision_classes.json
-  reports/metricas_vision.json, reports/curvas_vision.png, reports/matriz_confusion_vision.png
-
-Correcciones respecto al notebook original:
-  * Se borran carpetas .ipynb_checkpoints (Keras las tomaba como una 3a clase -> loss negativa)
-  * Clases fijas ["Apps", "Vehiculos"]
-  * preprocess_input de ResNet50 en vez de dividir entre 255
-  * Data augmentation + Dropout + EarlyStopping (hay muy pocas imágenes)
-"""
 import argparse
 import json
 import os
