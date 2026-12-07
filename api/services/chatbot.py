@@ -1,10 +1,3 @@
-"""
-Chatbot: conocimiento del dominio (asistente corporativo para empleados).
-
-Aquí vive TODO lo que el asistente "sabe decir": respuestas por intención,
-preguntas para pedir datos faltantes y los pasos de cada trámite.
-Separarlo del agente permite cambiar textos sin tocar la lógica.
-"""
 import re
 
 # Nombres legibles de cada intención (para la interfaz)
