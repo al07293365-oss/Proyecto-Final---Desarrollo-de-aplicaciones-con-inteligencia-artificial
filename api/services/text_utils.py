@@ -1,16 +1,3 @@
-"""
-Preprocesamiento de texto en español (el mismo que se usó en el notebook).
-
-Pasos:
-1. Minúsculas
-2. Quitar signos de puntuación
-3. Tokenizar
-4. Quitar palabras vacías (stopwords)
-5. Stemming (reducir cada palabra a su raíz)
-
-IMPORTANTE: el entrenamiento y la API usan ESTA misma función, para que el
-modelo vea el texto exactamente igual al entrenar y al predecir.
-"""
 import re
 
 try:
