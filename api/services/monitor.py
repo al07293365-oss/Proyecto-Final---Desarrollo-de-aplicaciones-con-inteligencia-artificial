@@ -1,10 +1,3 @@
-"""
-Monitoreo básico: bitácora (log) en archivo + métricas en memoria.
-
-- Cada petición se registra con su endpoint, estado y tiempo de respuesta.
-- Los errores se guardan (los últimos 20) para verlos en la interfaz.
-- /metrics devuelve todo esto en JSON y Streamlit lo muestra en la pestaña "Monitoreo".
-"""
 import logging
 import os
 import threading
