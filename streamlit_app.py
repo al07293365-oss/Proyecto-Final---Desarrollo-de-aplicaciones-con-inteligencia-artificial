@@ -104,7 +104,7 @@ with st.sidebar:
     st.caption("No compartas contraseñas ni datos personales sensibles. Las respuestas son generadas por IA y "
                "no sustituyen la revisión de RH, TI o Seguridad.")
 
-tab_chat, tab_vision, tab_monitor, tab_info = st.tabs(["💬 Asistente", "🖼️ Clasificador visual", "📊 Monitoreo", "ℹ️ Acerca de"])
+tab_chat, tab_vision, tab_monitor, tab_info = st.tabs(["Asistente", "Clasificador visual", "Monitoreo", "Acerca de"])
 
 
 # ------------------------------------------------------------ tab: chat
