@@ -214,14 +214,6 @@ with tab_monitor:
             st.dataframe(pd.DataFrame(filas), hide_index=True, use_container_width=True)
         else:
             st.info("Aún no hay métricas de evaluación (ejecuta los scripts de entrenamiento).")
-
-        errores = mon["ultimos_errores"] + st.session_state.errores_cliente
-        st.write("**Últimos errores**")
-        if errores:
-            st.dataframe(pd.DataFrame(errores), hide_index=True, use_container_width=True)
-        else:
-            st.success("Sin errores registrados.")
-
 # ------------------------------------------------------------ tab: info
 with tab_info:
     st.subheader("Acerca del sistema")
