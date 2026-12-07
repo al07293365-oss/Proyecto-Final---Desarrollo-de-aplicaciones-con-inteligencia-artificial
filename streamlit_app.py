@@ -180,40 +180,6 @@ with tab_vision:
             st.bar_chart(pd.DataFrame(res["top3"]).set_index("intencion"))
             st.caption(f"Texto procesado: `{res['texto_procesado']}`")
 
-# -------------------------------------------------------- tab: monitoreo
-with tab_monitor:
-    st.subheader("Monitoreo del sistema")
-    if st.button("Actualizar métricas"):
-        st.rerun()
-    datos, err = llamar_api("GET", "/api/v1/metrics")
-    if err:
-        st.error(err)
-    else:
-        mon = datos["monitoreo"]
-        c = st.columns(5)
-        c[0].metric("Peticiones", mon["total_peticiones"])
-        c[1].metric("Tasa de error", f"{mon['tasa_error']:.1%}")
-        c[2].metric("Latencia prom.", f"{mon['latencia_promedio_ms']:.0f} ms")
-        c[3].metric("Latencia p95", f"{mon['latencia_p95_ms']:.0f} ms")
-        c[4].metric("Tasa de fallback", f"{mon['tasa_fallback']:.1%}")
-
-        c1, c2 = st.columns(2)
-        if mon["intenciones"]:
-            c1.write("**Intenciones detectadas**")
-            c1.bar_chart(pd.Series(mon["intenciones"]))
-        if mon["capas_agente"]:
-            c2.write("**Decisiones por capa del agente**")
-            c2.bar_chart(pd.Series(mon["capas_agente"]))
-        st.caption(f"Confianza promedio NLP: {mon['confianza_promedio_nlp']:.0%} · Activo hace {mon['uptime_seg'] / 60:.0f} min")
-
-        st.write("**Métricas de evaluación de los modelos**")
-        ev = datos.get("evaluacion_modelos", {})
-        filas = [{"Modelo": k.upper(), "Accuracy": v.get("accuracy"), "Precisión": v.get("precision_macro"),
-                  "Recall": v.get("recall_macro"), "F1": v.get("f1_macro")} for k, v in ev.items()]
-        if filas:
-            st.dataframe(pd.DataFrame(filas), hide_index=True, use_container_width=True)
-        else:
-            st.info("Aún no hay métricas de evaluación (ejecuta los scripts de entrenamiento).")
 # ------------------------------------------------------------ tab: info
 with tab_info:
     st.subheader("Acerca del sistema")
