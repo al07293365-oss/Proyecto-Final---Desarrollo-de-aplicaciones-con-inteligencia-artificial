@@ -1,10 +1,6 @@
 """
 Interfaz web (Streamlit) del Asistente Corporativo Inteligente.
 
-La interfaz NO carga modelos: todo lo pide a la API REST de Flask (que corre en
-Colab y se publica con Cloudflare Tunnel). Por eso se puede desplegar gratis
-en Streamlit Community Cloud con dependencias muy ligeras.
-
 Configura la URL de la API en .streamlit/secrets.toml (o en los Secrets de
 Streamlit Cloud):
     API_URL = "https://xxxx.trycloudflare.com"
