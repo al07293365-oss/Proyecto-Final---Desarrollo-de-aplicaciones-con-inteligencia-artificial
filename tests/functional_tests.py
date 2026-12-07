@@ -1,15 +1,4 @@
-"""
-Pruebas FUNCIONALES contra la aplicación desplegada (API real con tus modelos).
 
-Uso:
-    python tests/functional_tests.py --url https://xxxx.trycloudflare.com \
-        --img-apps dataset/test/Apps/una.png --img-vehiculos dataset/test/Vehiculos/otra.jpg
-
-Genera evidencias en reports/:
-    pruebas_funcionales.csv   detalle de cada caso
-    pruebas_funcionales.md    tabla lista para pegar en el documento
-    metricas_chatbot.json     métricas del chatbot (exactitud, fallback, latencia, éxito de tareas)
-"""
 import argparse
 import csv
 import json
