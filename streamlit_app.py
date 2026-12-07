@@ -249,4 +249,6 @@ vehículos, incidentes, auditorías) y las urgencias pueden atenderse tarde.
 incidente) siempre las revisa una persona. No ingreses contraseñas ni datos personales sensibles.
 
 Creado por Jose Manuel Leal Chapa:)
+
+Me gusta mucho esto de crear tabs jejeje
 """)
