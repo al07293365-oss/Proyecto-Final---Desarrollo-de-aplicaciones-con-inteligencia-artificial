@@ -126,7 +126,7 @@ def mostrar_detalle(res):
 
 
 with tab_chat:
-    st.subheader("💬 ¿En qué te puedo ayudar hoy?")
+    st.subheader("¿En qué te puedo ayudar hoy?")
     if not st.session_state.mensajes:
         st.info("Ejemplos: *“Quiero pedir vacaciones del 15/01 al 20/01”*, *“No puedo entrar a mi correo”*, "
                 "*“Hubo un accidente en el almacén”*. Puedes adjuntar una captura de pantalla.")
