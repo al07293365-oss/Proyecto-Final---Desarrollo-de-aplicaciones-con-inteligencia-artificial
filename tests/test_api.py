@@ -1,13 +1,3 @@
-"""
-Pruebas automáticas de la API y del agente (pytest).
-
-No necesitan TensorFlow ni tus datos reales:
-  * NLP: se entrena un modelo pequeño con frases de ejemplo.
-  * Visión: se usa un modelo "falso" que decide por el color de la imagen
-    (azul -> Apps, rojo -> Vehiculos), pero con la validación de imágenes real.
-
-Ejecutar:  python -m pytest tests -v
-"""
 import io
 import os
 import sys
