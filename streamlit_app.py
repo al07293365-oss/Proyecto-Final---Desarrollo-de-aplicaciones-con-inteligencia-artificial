@@ -81,7 +81,7 @@ with st.sidebar:
         st.rerun()
 
     st.divider()
-    st.markdown("**Puedo ayudarte con:**\n- Aqui se edita toda la pagina! Vacaciones\n- 💻 Soporte de TI\n- 🚗 Vehículos\n- ⚠️ Incidentes\n- 📋 Auditorías\n- ❓ Consultas generales")
+    st.markdown("**Puedo ayudarte con:**\n- 🏝️ Vacaciones\n- 💻 Soporte de TI\n- 🚗 Vehículos\n- ⚠️ Incidentes\n- 📋 Auditorías\n- ❓ Consultas generales")
     st.divider()
 
 tab_chat, tab_vision, tab_info = st.tabs(["Asistente", "Clasificador visual", "Acerca de"])
