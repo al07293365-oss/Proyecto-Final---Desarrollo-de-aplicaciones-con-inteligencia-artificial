@@ -1,17 +1,3 @@
-"""
-API REST (Flask) del Asistente Corporativo Inteligente.
-
-Endpoints
----------
-GET  /health               Estado de la API y de los modelos
-POST /api/v1/intent        Clasifica la intención de un texto            {"texto": "..."}
-POST /api/v1/image         Clasifica una imagen (multipart, campo "imagen")
-POST /api/v1/agent         Agente híbrido: texto y/o imagen + session_id  (multipart o JSON)
-POST /api/v1/agent/reset   Borra la memoria de una sesión                 {"session_id": "..."}
-GET  /api/v1/metrics       Métricas de monitoreo + métricas de evaluación de los modelos
-
-Ejecutar:  python -m api.app      (desde la carpeta raíz del proyecto)
-"""
 import glob
 import json
 import os
