@@ -96,7 +96,7 @@ with st.sidebar:
     st.markdown("**Puedo ayudarte con:**\n- 🏖️ Vacaciones\n- 💻 Soporte de TI\n- 🚗 Vehículos\n- ⚠️ Incidentes\n- 📋 Auditorías\n- ❓ Consultas generales")
     st.divider()
 
-tab_chat, tab_vision, tab_monitor, tab_info = st.tabs(["Asistente", "Clasificador visual", "Monitoreo", "Acerca de"])
+tab_chat, tab_vision, tab_monitor, tab_info = st.tabs(["Asistente", "Clasificador visual", "Acerca de"])
 
 
 # ------------------------------------------------------------ tab: chat
