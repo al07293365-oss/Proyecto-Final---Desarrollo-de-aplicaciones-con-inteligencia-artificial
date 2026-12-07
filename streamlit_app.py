@@ -95,14 +95,6 @@ with st.sidebar:
     st.divider()
     st.markdown("**Puedo ayudarte con:**\n- 🏖️ Vacaciones\n- 💻 Soporte de TI\n- 🚗 Vehículos\n- ⚠️ Incidentes\n- 📋 Auditorías\n- ❓ Consultas generales")
     st.divider()
-    if st.button("Nueva conversación", use_container_width=True):
-        llamar_api("POST", "/api/v1/agent/reset", json={"session_id": st.session_state.session_id})
-        st.session_state.session_id = uuid.uuid4().hex[:12]
-        st.session_state.mensajes = []
-        st.rerun()
-    st.caption(f"Sesión: `{st.session_state.session_id}`")
-    st.caption("No compartas contraseñas ni datos personales sensibles. Las respuestas son generadas por IA y "
-               "no sustituyen la revisión de RH, TI o Seguridad.")
 
 tab_chat, tab_vision, tab_monitor, tab_info = st.tabs(["Asistente", "Clasificador visual", "Monitoreo", "Acerca de"])
 
