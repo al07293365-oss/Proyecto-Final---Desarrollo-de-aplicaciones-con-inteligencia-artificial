@@ -90,8 +90,7 @@ tab_chat, tab_vision, tab_info = st.tabs(["Asistente", "Clasificador visual", "A
 # ------------------------------------------------------------ tab: chat
 
 with tab_chat:
-    st.subheader("Hola, Soy Jose Leal IA
-    ¿En qué te puedo ayudar hoy?")
+    st.subheader("Hola, Soy Jose Leal IA, ¿En qué te puedo ayudar hoy?")
     if not st.session_state.mensajes:
         st.info("Ejemplos: *“Quiero pedir vacaciones del 15/01 al 20/01”*, *“No puedo entrar a mi correo”*, "
                 "*“Hubo un accidente en el almacén”*. Puedes adjuntar una captura de pantalla.")
